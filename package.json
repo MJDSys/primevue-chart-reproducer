@@ -1,0 +1,35 @@
+{
+  "name": "primevue-chart-reproducer",
+  "version": "0.0.0",
+  "license": "UNLICENSED",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "postinstall": "playwright install chromium-headless-shell firefox",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "chart.js": "4.5.1",
+    "primevue": "4.4.1",
+    "vue": "3.5.22"
+  },
+  "devDependencies": {
+    "@storybook/addon-docs": "9.1.15",
+    "@storybook/addon-vitest": "9.1.15",
+    "@storybook/vue3-vite": "9.1.15",
+    "@tsconfig/node20": "20.1.6",
+    "@types/node": "20",
+    "@vitejs/plugin-vue": "6.0.1",
+    "@vitest/browser": "3.2.4",
+    "@vue/compiler-dom": "3.5.22",
+    "@vue/server-renderer": "3.5.22",
+    "@vue/test-utils": "2.4.6",
+    "@vue/tsconfig": "0.8.1",
+    "playwright": "1.56.1",
+    "storybook": "9.1.15",
+    "typescript": "5.9.3",
+    "vite": "7.1.12",
+    "vitest": "3.2.4"
+  },
+  "packageManager": "yarn@4.10.3"
+}
